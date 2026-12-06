@@ -1,0 +1,26 @@
+# Secrets and deployment-local configuration
+.env
+.env.*
+!.env.example
+.clasp.json
+.clasprc.json
+**/ScriptProperties.json
+**/credentials.json
+**/service-account*.json
+**/token.json
+**/oauth*.json
+
+# Data exports and backups (may contain personal information)
+*.backup
+*.bak
+*.jsonl
+backup/
+backups/
+data/
+exports/
+private-data/
+
+# Local tooling
+node_modules/
+.DS_Store
+Thumbs.db
